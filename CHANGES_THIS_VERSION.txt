@@ -1,0 +1,26 @@
+AgriSmart — Dashboard + Driver Workflow Fix
+
+This version keeps the restored static landing-page hero and existing role dashboards.
+
+Fixed / added:
+- Increased typography across Farmer, Customer, Driver, and Admin dashboards.
+- Increased marketplace/product thumbnails and product card imagery.
+- Fixed dark/black complaint-card footer bars caused by a global footer CSS rule.
+- Google Maps is visible on the Driver overview and full Map page.
+- Driver delivery workflow now supports:
+  1) قبول التوصيل
+  2) بدء الرحلة إلى المزرعة
+  3) وصلت إلى المزرعة
+  4) تم استلام الطلب
+  5) بدء التوصيل للعميل
+  6) وصلت إلى العميل
+  7) تم التسليم
+- Trip start time and estimated arrival are stored in the shared order state.
+- Driver can report a delay with reason, extra minutes, and notes.
+- Driver can report operational incidents (accident, breakdown, pickup/delivery issue, wrong location, unavailable customer, etc.).
+- Delay/incident information appears for Customer tracking, Farmer orders/overview, and Admin monitoring.
+- Admin overview now includes delayed deliveries and operational issue monitoring.
+- Admin reports can export CSV for orders, inventory, complaints, deliveries, and incidents.
+- Legacy saved order steps are migrated to the expanded delivery-state model.
+
+Demo passwords remain: demo123

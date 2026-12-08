@@ -1,0 +1,10 @@
+This version is intentionally based directly on the last working AgriSmart_EGP_Maps_PortFixed build.
+
+Changes in this package:
+- NO intro video.
+- NO intro overlay.
+- NO new React launch logic.
+- NO changes to App.tsx.
+- Added only large subtle decorative bubble shapes to the existing hero via CSS.
+
+Everything else is inherited unchanged from the EGP/Maps/Port-fixed version.
