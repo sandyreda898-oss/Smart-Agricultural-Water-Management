@@ -1,0 +1,117 @@
+AGRISMART — FINAL POLISHED VERSION
+=================================
+
+1) REQUIREMENTS
+- Node.js 24+ required for the included local server.
+- Internet connection is recommended for the remote marketplace photos.
+- The core application still has local image fallbacks.
+
+2) RUN LOCALLY
+Open a terminal in this folder and run:
+
+  npm install
+  npm run dev
+
+Then open the URL printed in the terminal, normally:
+  http://127.0.0.1:5173
+
+3) PUBLIC EXPERIENCE
+The first page is public. Visitors can:
+- Explore the agricultural marketplace.
+- Preview products, prices and stock.
+- Learn what AgriSmart provides for farmers, customers and drivers.
+- Open Sign In or Create Account.
+
+Public Add to Cart does NOT create a basket. It directs the visitor to authentication first.
+
+4) LOCAL DEMO MODE
+Demo Mode is disabled by default and is available only through the local development server.
+In PowerShell, enable it for the current terminal before starting the app:
+
+  $env:AGRISMART_DEMO_MODE = "1"
+  npm run dev
+
+The login screen will show password-free entry buttons for Customer, Farmer, Driver and Admin.
+The server creates and uses data/demo/farm.sqlite, separate from data/farm.sqlite and
+AGRISMART_DB. Demo accounts and sample data are initialized once and are not reset at startup.
+Demo Mode refuses to start when NODE_ENV=production or when the production server is used.
+To disable it, set AGRISMART_DEMO_MODE to "0" or close the terminal and start the app normally.
+Never copy the Demo database over the application database.
+
+New non-admin users can also register as Farmer, Customer or Driver.
+
+5) ADMIN ACCOUNT
+Admin cannot be selected in public registration. For the normal application database, set both
+AGRISMART_ADMIN_EMAIL and AGRISMART_ADMIN_PASSWORD in the server environment to create the
+initial Admin account. Use a unique password with at least 12 characters; do not put credentials
+in source files or commit them. Demo Mode skips this bootstrap and provides its own Admin account.
+
+6) ROLE DASHBOARDS
+Farmer:
+- Product/inventory management
+- Orders
+- Complaints/support
+
+Customer:
+- Marketplace
+- Cart and checkout
+- Orders
+- Delivery tracking
+- Complaints/support
+
+Driver:
+- Online/offline availability and delivery opportunities
+- Accept/decline and assigned delivery status workflow
+- Vehicle category
+- Complaints/support
+
+Admin:
+- Live order, inventory, delivery and complaint statistics
+- Monthly sales chart from saved orders
+- User search, role filtering and account activation/suspension
+- Product/inventory management
+- Pickup-location approval and delivery-rate configuration
+- Driver assignment or reassignment before driver acceptance
+- Driver-review report investigation
+- Complaint management
+- CSV exports for orders, inventory, complaints and deliveries
+
+7) STUDENT-PROJECT DELIVERY DEMONSTRATION
+1. A Farmer opens Pickup location, submits one primary pickup area/address, and waits for Admin approval.
+2. Admin opens Delivery settings, approves the pickup location, enters a manual demo distance, and saves the price per kilometer.
+3. Customer adds approved products to the cart, enters a delivery area/address, reviews each farmer's demo fee and the final total, then confirms checkout.
+4. Driver selects a vehicle category, goes online, opens delivery opportunities, and accepts or declines. The exact customer address is available only after assignment.
+5. Driver advances the order status through delivery. After delivery, the Customer can rate the driver; product ratings remain separate.
+
+Delivery distances are manually configured demo estimates—not live road distances or Google Maps calculations. Each new farmer order saves its estimate, applied rate, fee, and pickup/delivery details. Existing orders are not repriced. Live GPS and real-time notifications are not implemented.
+
+8) IMPORTANT DESIGN NOTES
+- No logo animation.
+- No hero video.
+- The original static farm hero has been restored. There is no 3D rotation and no hero video.
+- The AgriSmart logo is static. The only navbar motion is the small orange active-section underline.
+- Landing-page sections use subtle fade-in/fade-out transitions while scrolling.
+- The color system uses lighter agricultural greens with a controlled orange accent.
+
+9) DATA AND AUTHENTICATION
+Accounts, sessions, carts, products, orders, deliveries and complaints are stored in SQLite and
+are scoped by account ownership. Pickup approvals, delivery pricing snapshots, driver availability
+and driver reviews are also stored in SQLite. The local Demo database is separate from the application database.
+The original farm_previews data remains preserved and is not assigned to a user automatically.
+
+
+IMPORTANT — DEV SERVER PORT
+---------------------------
+If port 5173 is already in use, this version automatically tries 5174, 5175, etc.
+Read the terminal line that starts with "AgriSmart:" and open that exact URL.
+
+To manually stop an old server on macOS if you want port 5173 back:
+  lsof -i :5173
+  kill $(lsof -t -i:5173)
+
+Do NOT run npm audit fix --force just to clear the audit warning; it can upgrade dependencies incompatibly.
+
+DELIVERY LOCATION LIMITATION
+----------------------------
+The driver page shows the saved pickup and delivery addresses. It does not show a live map,
+calculate a route, or track driver GPS.

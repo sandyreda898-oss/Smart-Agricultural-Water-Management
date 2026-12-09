@@ -1,0 +1,52 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+}
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+ol,
+ul,
+dialog {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  padding: 0;
+}
+ol,
+ul {
+  padding: 0;
+}
+img,
+video,
+svg {
+  display: block;
+  vertical-align: middle;
+}
+img,
+video {
+  max-width: 100%;
+}
+dialog {
+  padding: 0;
+}
+dialog:not([open]) {
+  display: none;
+}
