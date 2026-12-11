@@ -2,7 +2,7 @@ services:
   - type: web
     name: zeraatuk-api
     runtime: python
-    plan: standard
+    plan: free
     buildCommand: pip install -r backend/requirements.txt
     startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/services
@@ -39,16 +39,11 @@ services:
         value: sandyreda898@gmail.com
       - key: SMTP_PASSWORD
         sync: false
-    disk:
-      name: disease-uploads
-      mountPath: /opt/render/project/src/backend/uploads
-      sizeGB: 2
-
   - type: web
     name: zeraatuk-market
     runtime: node
     rootDir: AgriSmart
-    plan: starter
+    plan: free
     buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /
@@ -67,11 +62,6 @@ services:
         sync: false
       - key: AGRISMART_PROVISION_KEY
         sync: false
-    disk:
-      name: marketplace-data
-      mountPath: /opt/render/project/src/AgriSmart/data
-      sizeGB: 2
-
   - type: web
     name: zeraatuk-web
     runtime: static
@@ -92,5 +82,5 @@ databases:
   - name: zeraatuk-db
     databaseName: zeraatuk
     user: zeraatuk
-    plan: basic-256mb
+    plan: free
     postgresMajorVersion: "17"

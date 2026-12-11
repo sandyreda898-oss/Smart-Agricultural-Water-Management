@@ -1,14 +1,16 @@
-# Production deployment
+# Free deployment
 
-This project is prepared as a Render Blueprint because it contains three deployable parts: the React platform, the Python API, and the AgriSmart marketplace server. `render.yaml` provisions those services, a managed PostgreSQL database, and persistent disks for uploaded plant images and marketplace records.
+This repository includes a Render Blueprint for the React platform, Python API, and AgriSmart marketplace. The configuration uses Render free services and a free PostgreSQL database.
 
 ## Create the deployment
 
-1. Push this folder to a **private GitHub repository**. Keep `.env`, `backend/uploads`, `AgriSmart/data`, SQLite files, and `node_modules` out of Git; the root `.gitignore` excludes them. The marketplace starts with a fresh production database and admin account.
-2. In Render, choose **New → Blueprint**, connect that private repository, and use its `render.yaml`.
-3. During Blueprint setup, enter a Google App Password for `SMTP_PASSWORD`, create a strong password (at least 12 characters) for `AGRISMART_ADMIN_PASSWORD`, and set the same long random `AGRISMART_PROVISION_KEY` on both the API and marketplace services. Render generates `JWT_SECRET` and the platform subscription admin key.
-4. Review the Render price summary before creating the services. The current configuration is estimated at about **US$39/month** before tax or usage changes: Python API (2 GB) $25, marketplace server (512 MB) $7, PostgreSQL (256 MB) $6, plus about $1 for 4 GB total disk. The React static site is free. Render's free Postgres expires after 30 days, so this Blueprint uses paid persistent storage.
-5. After deployment, use the Render-assigned admin variables for the AgriSmart admin login and visit `https://zeraatuk-web.onrender.com/?admin=subscriptions` for platform subscription approvals. If Render assigns a different public hostname, update `CORS_ORIGINS`, `FRONTEND_URL`, `PUBLIC_API_URL`, and the frontend API/market URLs in `render.yaml`, then redeploy.
-6. Support requests are saved in the platform database and emailed to `ADMIN_EMAIL` when SMTP is configured. Review them at `https://zeraatuk-web.onrender.com/?admin=support` with the platform admin key. The marketplace account provisioning key must match on both backend services for automatic registration.
+1. Push this repository to GitHub and open Render, then choose **New > Blueprint** and connect the repository.
+2. During Blueprint setup, enter a Google App Password for `SMTP_PASSWORD`, create a strong password for `AGRISMART_ADMIN_PASSWORD`, and set the same long random `AGRISMART_PROVISION_KEY` on both the API and marketplace services. Render generates `JWT_SECRET` and the platform subscription admin key.
+3. Create the services and wait for the static site, API, marketplace, and database to deploy. The configured public URLs use the `zeraatuk-*.onrender.com` names. If Render assigns different names, update the API CORS/frontend URL values and frontend API/market URLs in `render.yaml`, then redeploy.
+4. Visit `https://zeraatuk-web.onrender.com/?admin=subscriptions` for platform subscription approvals. Support requests are stored in PostgreSQL and emailed to `ADMIN_EMAIL` when SMTP is configured; review them at `https://zeraatuk-web.onrender.com/?admin=support`. The marketplace provisioning key must match on both backend services for automatic registration.
 
-The deployment creates an empty production database; it does not upload the local marketplace SQLite database or local customer image folders. This avoids publishing local account and customer data. Export and migrate those records separately only if they are intentionally needed in production.
+## Free-tier data limits
+
+This is a free demo deployment. Render free web services can sleep when idle and their local filesystem is temporary. The marketplace currently stores its data in SQLite and product uploads on the service filesystem, so those can reset after a restart, redeploy, or sleep cycle. Render's free PostgreSQL database expires after 30 days. Do not use this configuration for important customer or production data; durable operation needs persistent paid storage or a separate database and file-storage provider.
+
+The deployment starts with fresh production data; it does not upload local marketplace databases, `.env` files, or customer uploads.
