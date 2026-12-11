@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pyjwt
+python-dotenv
+python-multipart
+numpy>=1.26
+Pillow>=10
+keras==3.13.2
+tensorflow==2.20.0
+pandas>=2.2,<3
+scikit-learn>=1.6,<2

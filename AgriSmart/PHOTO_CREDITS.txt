@@ -1,0 +1,23 @@
+Marketplace photo references (Unsplash)
+=======================================
+These image URLs are loaded remotely for the demo marketplace. Local product imagery is used as a fallback when a remote image cannot load.
+
+Tomatoes:
+https://unsplash.com/photos/a-bunch-of-tomatoes-on-a-white-surface-gh1PkIIqPvo
+
+Potatoes:
+https://unsplash.com/photos/a-pile-of-potatoes-with-brown-spots-on-them-9qX8dee7ZcY
+
+Carrots:
+https://unsplash.com/photos/fresh-carrots-with-green-tops-are-piled-up-vL2atfPFhFY
+
+Strawberries:
+https://unsplash.com/photos/a-close-up-of-three-strawberries-on-a-white-surface-HEjc18UUrJs
+
+Corn:
+https://unsplash.com/photos/corn-p7vTFBgQ7aw
+
+Homepage delivery route photo:
+Denis Zhyravlev / Pexels — Aerial View of Plowed Fields by the Road
+https://www.pexels.com/photo/aerial-view-of-plowed-fields-by-the-road-18918691/
+Used as a remote stock-photo background with local fallback.

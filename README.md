@@ -39,3 +39,11 @@ Smart-Agricultural-Water-Management/
 │       └── model_training_report.md
 │
 └── README.md
+
+## Integrated Zeraatak Azka Platform
+
+This repository also contains the Arabic RTL agriculture platform, including plant disease detection, smart irrigation, subscriptions, support, and the AgriSmart marketplace. The original water-management research files remain in their existing locations.
+
+- [Platform overview and local setup](docs/ZERAATAK_PLATFORM.md)
+- [Production deployment guide](DEPLOYMENT.md)
+- [Render Blueprint](render.yaml)

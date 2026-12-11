@@ -1,0 +1,8 @@
+AgriSmart fixes in this version
+
+- Replaced all visible currency text from dirham/AED wording to جنيه (EGP).
+- Replaced UAE demo locations with Damietta-area Egyptian locations.
+- Replaced the old Al Ain -> Al Dhaid map embed with a no-key Google Maps embed centered on Damietta, Egypt.
+- Updated the external directions link to Damietta -> New Damietta.
+- Added fullscreen support to the embedded maps.
+- Dev server now automatically falls back from port 5173 to 5174/5175/etc when the port is already occupied.
