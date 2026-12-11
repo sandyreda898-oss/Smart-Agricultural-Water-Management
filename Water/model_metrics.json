@@ -1,0 +1,10 @@
+{
+    "target": "estimated_etc_minus_rain_mm",
+    "evaluation_method": "Grouped spatial holdout",
+    "test_rows": 56,
+    "MAE": 0.123898,
+    "RMSE": 0.314561,
+    "R2": 0.999987,
+    "metric_unit": "mm",
+    "interpretation_warning": "The target is an estimated ETc-minus-rainfall indicator, not field-measured irrigation. High performance does not establish real-world irrigation prediction accuracy."
+}

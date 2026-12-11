@@ -1,0 +1,1 @@
+date,farm_id,crop_type,rice_variety,growth_stage_ar,et0_mm,precipitation_mm,tmean_c,rh_pct,solar_mj_m2_day,wind_ms,growth_day,kc,percolation_mm_day,soil_texture,irrigation_system,standing_water_mm,area_feddan,observed_irrigation_m3,observed_irrigation_mm

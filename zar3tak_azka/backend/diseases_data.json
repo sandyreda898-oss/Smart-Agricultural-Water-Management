@@ -1,0 +1,617 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "crop_ar": "الفلفل الرومي",
+    "arabic_name": "التبقع البكتيري",
+    "english_label": "Bacterial Spot",
+    "scientific_name": "Xanthomonas spp.",
+    "short_symptoms": [
+      "بقع مائية ثم بنية داكنة على الأوراق",
+      "اصفرار وتساقط الأوراق والثمار المصابة"
+    ],
+    "egyptian_explanation": "إصابة بكتيرية بتظهر على ورق الفلفل والثمار خصوصاً مع الرطوبة العالية وبتضعف النبات وتقلل الإنتاج.",
+    "causes": "الرطوبة العالية، رذاذ المطر أو الري بالرش، ووجود بقايا نباتية مصابة.",
+    "treatment_summary": "تجنب الري فوق الأوراق، وما تشتغلش بين النباتات وهي مبلولة لتقليل انتقال العدوى. نظّف أدوات التقليم، وتخلص من البقايا المصابة، واستشر مهندسًا زراعيًا لو الإصابة منتشرة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "لو الإصابة انتشرت بسرعة على الأوراق أو الثمار أو لم تتحسن بعد العلاج الأولي.",
+    "prevention_tips": [
+      "استخدام شتلات وتقاوي سليمة وموثوقة",
+      "تحسين التهوية وتجنب زيادة الرطوبة على الأوراق",
+      "تنظيف الغيط من بقايا المحاصيل المصابة"
+    ],
+    "treatment_steps": [
+      "تجنب الري فوق الأوراق، وما تشتغلش بين النباتات وهي مبلولة لتقليل انتقال العدوى.",
+      "نظّف أدوات التقليم، وتخلص من البقايا المصابة، واستشر مهندسًا زراعيًا لو الإصابة منتشرة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper",
+        "title": "Bacterial spot of tomato and pepper — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Pepper__bell___healthy": {
+    "crop_ar": "الفلفل الرومي",
+    "arabic_name": "نبات سليم",
+    "english_label": "Healthy",
+    "scientific_name": "Capsicum annuum",
+    "short_symptoms": [
+      "أوراق خضراء منتظمة بدون بقع مرضية",
+      "نمو طبيعي ومتوازن للساق والأوراق"
+    ],
+    "egyptian_explanation": "ورقة الفلفل شكلها سليم ومافيش عليها علامات مرض أو إصابة واضحة.",
+    "causes": "لا توجد إصابة مرضية ظاهرة في العينة المفحوصة.",
+    "treatment_summary": "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي. استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "عند ظهور أي بقع أو اصفرار مفاجئ أو التفاف غير طبيعي في الأوراق.",
+    "prevention_tips": [
+      "الفحص الأسبوعي المنتظم للغيط",
+      "الاعتدال في الري والتسميد",
+      "الحفاظ على نظافة محيط الزراعة"
+    ],
+    "treatment_steps": [
+      "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي.",
+      "استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+        "title": "Tomato leaf spot diseases — University of Minnesota Extension (general leaf-wetness prevention)"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Potato___Early_blight": {
+    "crop_ar": "البطاطس",
+    "arabic_name": "اللفحة المبكرة",
+    "english_label": "Early Blight",
+    "scientific_name": "Alternaria solani",
+    "short_symptoms": [
+      "بقع بنية دائرية بحلقات متداخلة على الأوراق السفلية",
+      "اصفرار الأوراق وجفافها وتقدمها للأعلى"
+    ],
+    "egyptian_explanation": "مرض فطري شائع في البطاطس بيبدأ غالباً على الأوراق القديمة وبيعمل بقع بنية دائرية واضحة.",
+    "causes": "تذبذب درجات الحرارة، ارتفاع الرطوبة، وضعف النباتات أو نقص التغذية.",
+    "treatment_summary": "أزل الأوراق المصابة بشدة وتخلص منها بعيدًا عن النباتات السليمة. قلل بلل الأوراق، وحسن التهوية، واتبع دورة زراعية مناسبة. اطلب تأكيد التشخيص لو الإصابة بتزيد.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا زادت البقع بسرعة أو امتدت لجزء كبير من المجموع الخضري.",
+    "prevention_tips": [
+      "زراعة تقاوي سليمة ومعتمدة",
+      "عدم الإفراط في الري وتنظيم التسميد",
+      "اتباع دورة زراعية مناسبة"
+    ],
+    "treatment_steps": [
+      "أزل الأوراق المصابة بشدة وتخلص منها بعيدًا عن النباتات السليمة.",
+      "قلل بلل الأوراق، وحسن التهوية، واتبع دورة زراعية مناسبة. اطلب تأكيد التشخيص لو الإصابة بتزيد."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.psu.edu/identifying-potato-diseases-in-pennsylvania",
+        "title": "Identifying Potato Diseases — Penn State Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Potato___Late_blight": {
+    "crop_ar": "البطاطس",
+    "arabic_name": "اللفحة المتأخرة",
+    "english_label": "Late Blight",
+    "scientific_name": "Phytophthora infestans",
+    "short_symptoms": [
+      "بقع مائية داكنة أو بنية مسودة سريعة الانتشار",
+      "ذبول سريع للأوراق والسيقان في الأجواء الرطبة"
+    ],
+    "egyptian_explanation": "من أخطر أمراض البطاطس وبينتشر بسرعة جداً في الجو البارد والرطب، ومحتاج تدخل سريع.",
+    "causes": "انخفاض الحرارة نسبياً مع ارتفاع الرطوبة الجوية أو الندى والضباب الكثيف.",
+    "treatment_summary": "اللفحة المتأخرة قد تنتشر بسرعة؛ اعزل النباتات المشتبه بها واطلب تأكيد التشخيص من مهندس زراعي بسرعة. حافظ على الأوراق جافة قدر الإمكان، وقلل الري فوق المجموع الخضري، وتخلص من البقايا المصابة حسب الإرشاد المحلي.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "فوراً عند ملاحظة انتشار سريع للبقع أو رطوبة عالية مستمرة في الغيط.",
+    "prevention_tips": [
+      "مراقبة الطقس والرطوبة بانتظام",
+      "تجنب الري الزائد وتصريف المياه الجيدة",
+      "إزالة النباتات شديدة الإصابة بحذر"
+    ],
+    "treatment_steps": [
+      "اللفحة المتأخرة قد تنتشر بسرعة؛ اعزل النباتات المشتبه بها واطلب تأكيد التشخيص من مهندس زراعي بسرعة.",
+      "حافظ على الأوراق جافة قدر الإمكان، وقلل الري فوق المجموع الخضري، وتخلص من البقايا المصابة حسب الإرشاد المحلي."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+        "title": "Late blight of tomato and potato — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Potato___healthy": {
+    "crop_ar": "البطاطس",
+    "arabic_name": "نبات سليم",
+    "english_label": "Healthy",
+    "scientific_name": "Solanum tuberosum",
+    "short_symptoms": [
+      "مجموع خضري أخضر سليم خالٍ من البقع",
+      "نمو منتظم بدون ذبول أو اصفرار مرضي"
+    ],
+    "egyptian_explanation": "الورقة سليمة ومافيش عليها مؤشرات لمرض أو آفة في الصورة الحالية.",
+    "causes": "لا توجد إصابة مرضية ظاهرة في العينة المفحوصة.",
+    "treatment_summary": "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي. استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "عند ظهور بقع داكنة أو ذبول أو تغير غير طبيعي في لون الأوراق.",
+    "prevention_tips": [
+      "المتابعة الدورية خاصة في فترات تغير الجو",
+      "الحفاظ على توازن الري والصرف",
+      "استخدام تقاوي سليمة في المواسم القادمة"
+    ],
+    "treatment_steps": [
+      "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي.",
+      "استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes",
+        "title": "Growing potatoes — University of Minnesota Extension (general potato disease prevention)"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Bacterial_spot": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "التبقع البكتيري",
+    "english_label": "Bacterial Spot",
+    "scientific_name": "Xanthomonas spp.",
+    "short_symptoms": [
+      "بقع صغيرة داكنة أو مائية على الأوراق",
+      "اصفرار حول البقع وتساقط الأوراق المصابة"
+    ],
+    "egyptian_explanation": "إصابة بكتيرية بتصيب أوراق الطماطم وبتظهر كبقع داكنة صغيرة ومع الوقت بتأثر على حيوية النبات.",
+    "causes": "الرطوبة العالية، الأمطار، أو انتقال العدوى بالرذاذ والأدوات الملوثة.",
+    "treatment_summary": "تجنب الري فوق الأوراق، وما تشتغلش بين النباتات وهي مبلولة لتقليل انتقال العدوى. نظّف أدوات التقليم، وتخلص من البقايا المصابة، واستشر مهندسًا زراعيًا لو الإصابة منتشرة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا زادت البقع على الأوراق الحديثة أو ظهرت أعراض على الثمار.",
+    "prevention_tips": [
+      "استخدام بذور وشتلات سليمة",
+      "تجنب الري بالرش قدر الإمكان",
+      "تعقيم الأدوات والتخلص من البقايا المصابة"
+    ],
+    "treatment_steps": [
+      "تجنب الري فوق الأوراق، وما تشتغلش بين النباتات وهي مبلولة لتقليل انتقال العدوى.",
+      "نظّف أدوات التقليم، وتخلص من البقايا المصابة، واستشر مهندسًا زراعيًا لو الإصابة منتشرة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper",
+        "title": "Bacterial spot of tomato and pepper — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Early_blight": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "اللفحة المبكرة",
+    "english_label": "Early Blight",
+    "scientific_name": "Alternaria solani",
+    "short_symptoms": [
+      "بقع بنية على الأوراق",
+      "اصفرار وجفاف الأوراق"
+    ],
+    "egyptian_explanation": "مرض فطري يصيب أوراق الطماطم ويؤدي إلى تلفها وجفافها.",
+    "causes": "الرطوبة العالية، الأمطار، سوء التهوية.",
+    "treatment_summary": "أزل الأوراق المصابة بشدة وتخلص منها بعيدًا عن النباتات السليمة. قلل بلل الأوراق، وحسن التهوية، واتبع دورة زراعية مناسبة. اطلب تأكيد التشخيص لو الإصابة بتزيد.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا استمر المرض رغم العلاج أو زاد الانتشار.",
+    "prevention_tips": [
+      "استخدام أصناف مقاومة",
+      "تحسين التهوية بين النباتات",
+      "عدم الإفراط في الري"
+    ],
+    "treatment_steps": [
+      "أزل الأوراق المصابة بشدة وتخلص منها بعيدًا عن النباتات السليمة.",
+      "قلل بلل الأوراق، وحسن التهوية، واتبع دورة زراعية مناسبة. اطلب تأكيد التشخيص لو الإصابة بتزيد."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+        "title": "Tomato leaf spot diseases — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Late_blight": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "اللفحة المتأخرة",
+    "english_label": "Late Blight",
+    "scientific_name": "Phytophthora infestans",
+    "short_symptoms": [
+      "بقع بنية داكنة أو مائية سريعة الانتشار على الأوراق",
+      "تلف سريع للأوراق والسيقان في الجو الرطب"
+    ],
+    "egyptian_explanation": "مرض فطري سريع الانتشار في الطماطم وبيسبب ضرر كبير لو ماتلحقش بدري في الأجواء الرطبة.",
+    "causes": "الرطوبة العالية والجو البارد أو الممطر مع ضعف التهوية.",
+    "treatment_summary": "اللفحة المتأخرة قد تنتشر بسرعة؛ اعزل النباتات المشتبه بها واطلب تأكيد التشخيص من مهندس زراعي بسرعة. حافظ على الأوراق جافة قدر الإمكان، وقلل الري فوق المجموع الخضري، وتخلص من البقايا المصابة حسب الإرشاد المحلي.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "بشكل عاجل إذا ظهرت بقع سريعة التمدد أو إصابة على الساق والثمار.",
+    "prevention_tips": [
+      "تحسين التهوية وتقليل الرطوبة حول النباتات",
+      "متابعة الغيط باستمرار وقت الرطوبة العالية",
+      "إزالة الأجزاء المصابة والتخلص منها بعيداً"
+    ],
+    "treatment_steps": [
+      "اللفحة المتأخرة قد تنتشر بسرعة؛ اعزل النباتات المشتبه بها واطلب تأكيد التشخيص من مهندس زراعي بسرعة.",
+      "حافظ على الأوراق جافة قدر الإمكان، وقلل الري فوق المجموع الخضري، وتخلص من البقايا المصابة حسب الإرشاد المحلي."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+        "title": "Late blight of tomato and potato — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Leaf_Mold": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "عفن الأوراق",
+    "english_label": "Leaf Mold",
+    "scientific_name": "Passalora fulva",
+    "short_symptoms": [
+      "بقع صفراء باهتة على السطح العلوي للورقة",
+      "نمو زغبي زيتوني أو رمادي على السطح السفلي"
+    ],
+    "egyptian_explanation": "إصابة فطرية بتظهر غالباً في الأماكن المغلقة أو ذات الرطوبة العالية وبتعمل طبقة ناعمة تحت الورقة.",
+    "causes": "ارتفاع الرطوبة النسبية وسوء التهوية خصوصاً في الصوب أو الزراعات الكثيفة.",
+    "treatment_summary": "قلل الرطوبة وبلل الأوراق، وحسن التهوية خصوصًا داخل الصوب. أزل الأجزاء المصابة ونظف الأدوات والأسطح، واطلب تأكيدًا لو الأعراض بتتشابه مع نقص العناصر.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا استمرت الرطوبة مرتفعة أو انتشر العفن على معظم الأوراق.",
+    "prevention_tips": [
+      "زيادة التهوية وتقليل الرطوبة",
+      "تجنب زحام النباتات وتقليم الأوراق السفلية الزائدة بحذر",
+      "الاعتدال في الري"
+    ],
+    "treatment_steps": [
+      "قلل الرطوبة وبلل الأوراق، وحسن التهوية خصوصًا داخل الصوب.",
+      "أزل الأجزاء المصابة ونظف الأدوات والأسطح، واطلب تأكيدًا لو الأعراض بتتشابه مع نقص العناصر."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/tomato-leaf-mold/",
+        "title": "Tomato Leaf Mold — Cornell Vegetables"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "تبقع أوراق السبتوريا",
+    "english_label": "Septoria Leaf Spot",
+    "scientific_name": "Septoria lycopersici",
+    "short_symptoms": [
+      "بقع دائرية صغيرة متعددة بحواف داكنة ومركز فاتح",
+      "اصفرار وتساقط مبكر للأوراق السفلية"
+    ],
+    "egyptian_explanation": "مرض فطري بيعمل نقط صغيرة كتير على الورقة وبيخلي الأوراق تصفر وتقع بدري.",
+    "causes": "الرطوبة العالية، تناثر المياه من الأرض على الأوراق، وبقايا النباتات المصابة.",
+    "treatment_summary": "أزل الأوراق المصابة بشدة وتخلص منها بطريقة آمنة. وجّه الري للتربة، وحسن التهوية، وتجنب العمل بين النباتات وهي مبلولة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "لو تساقطت أوراق كتير وبدأ المحصول يتأثر بالتعرض المباشر للشمس.",
+    "prevention_tips": [
+      "تجنب تناثر ماء الري على الأوراق",
+      "التخلص من بقايا المحصول السابق",
+      "الحفاظ على مسافات مناسبة للتهوية"
+    ],
+    "treatment_steps": [
+      "أزل الأوراق المصابة بشدة وتخلص منها بطريقة آمنة.",
+      "وجّه الري للتربة، وحسن التهوية، وتجنب العمل بين النباتات وهي مبلولة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+        "title": "Tomato leaf spot diseases — University of Minnesota Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "العنكبوت الأحمر",
+    "english_label": "Two-spotted Spider Mite",
+    "scientific_name": "Tetranychus urticae",
+    "short_symptoms": [
+      "نقط صفراء دقيقة شبيهة بالوخز على الأوراق",
+      "بهتان أو جفاف الأوراق مع وجود خيوط عنكبوتية دقيقة في الإصابات المتقدمة"
+    ],
+    "egyptian_explanation": "آفة أكاروسية بتكثر في الجو الحار والجاف وبتشفط عصارة الورقة فتخليها تبهت وتصفر.",
+    "causes": "ارتفاع الحرارة والجفاف، الأتربة، وعدم متابعة الإصابات المبكرة.",
+    "treatment_summary": "افحص السطح السفلي للأوراق بعناية لتأكيد وجود الأكاروس. قلل إجهاد الجفاف والأتربة، واطلب من مهندس زراعي وضع خطة مكافحة متكاملة مناسبة للمحصول.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا زادت النقط الصفراء أو ظهرت خيوط واضحة وانتشرت الإصابة سريعاً.",
+    "prevention_tips": [
+      "الفحص المبكر للسطح السفلي للأوراق",
+      "تجنب الإجهاد المائي والجفاف الشديد",
+      "تقليل الأتربة والحشائش المحيطة بالغيط"
+    ],
+    "treatment_steps": [
+      "افحص السطح السفلي للأوراق بعناية لتأكيد وجود الأكاروس.",
+      "قلل إجهاد الجفاف والأتربة، واطلب من مهندس زراعي وضع خطة مكافحة متكاملة مناسبة للمحصول."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.psu.edu/twospotted-spider-mite",
+        "title": "Twospotted Spider Mite — Penn State Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato__Target_Spot": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "البقعة الهدفية",
+    "english_label": "Target Spot",
+    "scientific_name": "Corynespora cassiicola",
+    "short_symptoms": [
+      "بقع بنية دائرية غالباً بحلقات خفيفة تشبه الهدف",
+      "اصفرار وتلف الأوراق مع انتشار البقع"
+    ],
+    "egyptian_explanation": "مرض فطري بيسبب بقع دائرية على ورق الطماطم وبيقلل كفاءة الورقة في التمثيل الضوئي.",
+    "causes": "الرطوبة العالية، الحرارة الدافئة، وسوء التهوية بين النباتات.",
+    "treatment_summary": "قلل بلل الأوراق وحسن حركة الهواء داخل المجموع الخضري. أزل البقايا المصابة واطلب تأكيدًا من مهندس زراعي لأن بقع الأوراق قد تتشابه.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "إذا زادت البقع وانتشرت على أوراق إضافية رغم الرعاية.",
+    "prevention_tips": [
+      "تحسين التهوية وتنظيم كثافة النباتات",
+      "الاعتدال في الري وتجنب الرطوبة الزائدة",
+      "الفحص المستمر للأوراق"
+    ],
+    "treatment_steps": [
+      "قلل بلل الأوراق وحسن حركة الهواء داخل المجموع الخضري.",
+      "أزل البقايا المصابة واطلب تأكيدًا من مهندس زراعي لأن بقع الأوراق قد تتشابه."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://ask.ifas.ufl.edu/publication/pp351",
+        "title": "Target Spot of Tomato — UF/IFAS Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "فيروس تجعد واصفرار الأوراق",
+    "english_label": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "scientific_name": "Tomato yellow leaf curl virus",
+    "short_symptoms": [
+      "التفاف وتجعد حواف الأوراق للأعلى مع اصفرار واضح",
+      "تقزم النبات وصغر حجم الأوراق الجديدة"
+    ],
+    "egyptian_explanation": "إصابة فيروسية بتخلي الورق يتجعد ويصفر والنبات يقف نموه، وبتنتقل غالباً عن طريق الذبابة البيضاء.",
+    "causes": "انتقال الفيروس عبر الحشرات الناقلة مثل الذبابة البيضاء أو شتلات مصابة.",
+    "treatment_summary": "لا يوجد علاج كيميائي يشفي النبات المصاب بالفيروس؛ اعزل النبات المشتبه به واطلب تأكيد التشخيص. تابع الحشرات الناقلة ونظافة المشتل، ولا تستخدم مبيدًا من غير إرشاد محلي مسجل.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "مراجعة مهندس زراعي فوراً لتقييم نسبة الإصابة في الغيط ومنع انتقالها لباقي النباتات.",
+    "prevention_tips": [
+      "استخدام شتلات سليمة وأصناف متحملة للفيروس",
+      "مكافحة الحشرات الناقلة مبكراً",
+      "إزالة النباتات المصابة بشدة لتقليل مصدر العدوى"
+    ],
+    "treatment_steps": [
+      "لا يوجد علاج كيميائي يشفي النبات المصاب بالفيروس؛ اعزل النبات المشتبه به واطلب تأكيد التشخيص.",
+      "تابع الحشرات الناقلة ونظافة المشتل، ولا تستخدم مبيدًا من غير إرشاد محلي مسجل."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus",
+        "title": "Tomato Yellow Leaf Curl Virus — NC State Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "فيروس موزاييك الطماطم",
+    "english_label": "Tomato Mosaic Virus (ToMV)",
+    "scientific_name": "Tobamovirus / Tomato mosaic virus",
+    "short_symptoms": [
+      "تبقع أخضر فاتح وأخضر داكن يشبه الفسيفساء على الأوراق",
+      "تشوه أو تجعد بسيط في شكل الأوراق وضعف النمو"
+    ],
+    "egyptian_explanation": "فيروس بيسبب شكل مرقش (فاتح وغامق) على ورقة الطماطم وبيسهل انتقاله باللمس والأدوات.",
+    "causes": "انتقال العدوى عبر الأدوات، الأيدي، أو ملامسة نباتات مصابة وبذور غير سليمة.",
+    "treatment_summary": "لا يوجد علاج كيميائي يشفي الإصابة الفيروسية؛ نظف الأدوات واغسل اليدين بعد التعامل مع النبات المصاب. اعزل النبات المشتبه به واطلب تأكيدًا من مهندس زراعي قبل إزالة نباتات من المحصول.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "عند ملاحظة انتشار الأعراض في أكثر من نبات لتحديد خطة العزل والإدارة السليمة.",
+    "prevention_tips": [
+      "استخدام بذور وشتلات سليمة",
+      "تعقيم أدوات التقليم والعمل باستمرار",
+      "عدم لمس النباتات السليمة بعد المصابة مباشرة"
+    ],
+    "treatment_steps": [
+      "لا يوجد علاج كيميائي يشفي الإصابة الفيروسية؛ نظف الأدوات واغسل اليدين بعد التعامل مع النبات المصاب.",
+      "اعزل النبات المشتبه به واطلب تأكيدًا من مهندس زراعي قبل إزالة نباتات من المحصول."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://hortsense.cahnrs.wsu.edu/fact-sheet/tomato-mosaic-viruses/",
+        "title": "Tomato Mosaic Viruses — Washington State University Extension"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  },
+  "Tomato_healthy": {
+    "crop_ar": "الطماطم",
+    "arabic_name": "نبات سليم",
+    "english_label": "Healthy",
+    "scientific_name": "Solanum lycopersicum",
+    "short_symptoms": [
+      "أوراق خضراء سليمة بدون بقع أو التفاف مرضي",
+      "نمو منتظم وقوي للمجموع الخضري"
+    ],
+    "egyptian_explanation": "ورقة الطماطم تبدو سليمة ومافيش عليها علامات مرض أو إصابة في الصورة دي.",
+    "causes": "لا توجد إصابة مرضية ظاهرة في العينة المفحوصة.",
+    "treatment_summary": "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي. استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة.",
+    "active_materials": "لا توجد مادة فعالة تم التحقق من تسجيلها لهذا المرض والمحصول في مصر؛ راجع مهندسًا زراعيًا.",
+    "application_method": "النظام لا يحدد منتجًا أو جرعة أو موعد رش. استخدم أي مبيد فقط إذا كان مسجلًا في مصر للمحصول والآفة، واتبع الملصق وفترة ما قبل الحصاد.",
+    "when_to_consult": "عند ظهور بقع بنية أو صفراء أو التفاف غير طبيعي في الأوراق.",
+    "prevention_tips": [
+      "الفحص المستمر للأوراق خاصة في الجو الرطب أو الحار",
+      "الاعتدال في الري والتسميد",
+      "الحفاظ على نظافة الغيط"
+    ],
+    "treatment_steps": [
+      "التصنيف الظاهر للنبات سليم؛ ما تستخدمش مبيد بناءً على الصورة دي.",
+      "استمر في المتابعة الزراعية المعتادة، وأعد التصوير لو ظهرت أعراض جديدة."
+    ],
+    "recommended_active_ingredients": [],
+    "safety_precautions": [
+      "لا تخلط مبيدات ولا تحدد جرعة اعتمادًا على نتيجة الصورة.",
+      "تحقق من تسجيل المنتج للمحصول والآفة لدى لجنة مبيدات الآفات الزراعية، والتزم بالملصق ومعدات الوقاية وفترة ما قبل الحصاد.",
+      "المراجع الزراعية المذكورة إرشادية ودولية؛ لا تعني أن مبيدًا بعينه مسجل في مصر."
+    ],
+    "references": [
+      {
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+        "title": "Tomato leaf spot diseases — University of Minnesota Extension (general leaf-wetness prevention)"
+      },
+      {
+        "url": "https://www.fao.org/pesticide-registration-toolkit/information-sources/registrations-elsewhere/africa/en",
+        "title": "FAO Pesticide Registration Toolkit — Egypt registration authority"
+      }
+    ]
+  }
+}

@@ -1,0 +1,612 @@
+/* Final responsive layout layer shared by AgriSmart's public, auth and portal views. */
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 0;
+}
+
+html {
+  overflow-x: clip;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  min-height: 100svh;
+  overflow-x: clip;
+  font-size: clamp(0.9375rem, 0.2vw + 0.9rem, 1rem);
+}
+
+#root,
+.public-site,
+.portal,
+.portal-main,
+.portal-content,
+.auth-page,
+.auth-form-panel,
+.auth-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.public-site,
+.portal {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.public-site *,
+.portal *,
+.auth-page * {
+  min-width: 0;
+}
+
+.public-site img,
+.portal img,
+.auth-page img,
+.public-site video,
+.portal video,
+.public-site canvas,
+.portal canvas {
+  max-width: 100%;
+}
+
+.public-site .wrap {
+  width: min(calc(100% - 2 * clamp(16px, 3vw, 40px)), 1320px);
+  max-width: 1320px;
+}
+
+.mast {
+  inset-inline: 0;
+}
+
+.mast-inner {
+  width: min(calc(100% - 2 * clamp(12px, 2vw, 28px)), 1480px);
+  max-width: 1480px;
+  padding-inline: clamp(12px, 2vw, 29px);
+  gap: clamp(8px, 1.4vw, 20px);
+}
+
+.mast nav,
+.navtools,
+.navstart,
+.portal-topbar,
+.portal-top-actions,
+.portal-side nav {
+  min-width: 0;
+}
+
+.hero-grid {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(16px, 3vw, 44px);
+}
+
+.herocopy,
+.headingrow > *,
+.public-heading > *,
+.portal-topbar > *,
+.portal-content > *,
+.portal .dash-grid > *,
+.portal .dash-kpis > * {
+  min-width: 0;
+}
+
+.herocopy h1 {
+  font-size: clamp(2.25rem, 5vw, 4.75rem);
+  overflow-wrap: anywhere;
+}
+
+.public-products,
+.solution-cards,
+.public-delivery,
+.about-grid,
+.about-stats,
+.tracking-grid,
+.google-map-card,
+.portal .dash-grid,
+.portal .dash-kpis,
+.portal .complaints-layout,
+.portal .tracking-grid,
+.portal .user-admin-grid,
+.portal .report-summary,
+.portal .report-cards,
+.portal .admin-five,
+.portal .dash-products,
+.portal .mini-products {
+  min-width: 0;
+}
+
+.public-products article,
+.solution-cards article,
+.portal .dash-card,
+.portal .dash-kpi,
+.portal .review-item,
+.portal .opportunity-card,
+.portal .delivery-jobs > article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.public-product-copy,
+.public-product-copy > div,
+.portal .dash-kpi > div,
+.portal .product-card-copy,
+.portal .delivery-title > div {
+  min-width: 0;
+}
+
+.portal {
+  grid-template-columns: minmax(220px, 260px) minmax(0, 1fr);
+}
+
+.portal-side {
+  width: auto;
+  min-width: 0;
+}
+
+.portal-main {
+  width: 100%;
+}
+
+.portal-content {
+  width: min(100%, 1440px);
+  margin-inline: auto;
+  padding: clamp(16px, 2.2vw, 30px);
+}
+
+.portal-topbar {
+  min-height: 76px;
+  height: auto;
+  padding-inline: clamp(14px, 2vw, 28px);
+  gap: 10px 16px;
+}
+
+.portal-topbar h1 {
+  font-size: clamp(1.125rem, 2vw, 1.75rem);
+  overflow-wrap: anywhere;
+}
+
+.portal .data-table-wrap,
+.portal .table-wrap,
+.portal .table-scroll,
+.portal .delivery-progress,
+.portal .data-table-scroll {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.portal table {
+  max-width: 100%;
+}
+
+.portal input,
+.portal select,
+.portal textarea,
+.auth-page input,
+.auth-page select,
+.auth-page textarea,
+.public-site input,
+.public-site select,
+.public-site textarea {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.auth-page {
+  grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
+}
+
+.auth-brand-panel,
+.auth-form-panel {
+  min-width: 0;
+}
+
+.auth-form-panel {
+  padding-inline: clamp(16px, 4vw, 40px);
+}
+
+.auth-card {
+  width: min(100%, 520px);
+  padding: clamp(18px, 3vw, 30px);
+}
+
+@media (min-width: 1650px) {
+  .public-site .wrap {
+    width: min(calc(100% - 80px), 1440px);
+    max-width: 1440px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .portal {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+
+  .portal-side {
+    padding-inline: 7px;
+  }
+
+  .portal-brand .wordmark {
+    font-size: 17px;
+  }
+
+  .portal-brand small,
+  .portal-user div,
+  .portal-side nav span,
+  .portal-logout {
+    font-size: 0 !important;
+  }
+
+  .portal-user {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 7px;
+  }
+
+  .portal-side nav button,
+  .portal-logout {
+    justify-content: center;
+    padding-inline: 8px !important;
+  }
+
+  .portal-content {
+    padding: clamp(14px, 2vw, 22px);
+  }
+
+  .portal .dash-grid.two,
+  .portal .complaints-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .herocopy {
+    max-width: 760px;
+  }
+
+  .auth-page {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .hero-grid {
+    min-height: 0;
+  }
+
+  .public-products,
+  .portal .dash-products,
+  .portal .mini-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .public-delivery,
+  .portal .tracking-grid,
+  .portal .google-map-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-brand-panel {
+    display: none;
+  }
+
+  .auth-form-panel {
+    min-height: 100svh;
+  }
+
+  .about-grid,
+  .portal .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .public-cta > .wrap {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 650px) {
+  .public-site .wrap {
+    width: calc(100% - 28px);
+  }
+
+  .mast {
+    inset-block-start: 10px;
+  }
+
+  .mast-inner {
+    height: 62px;
+  }
+
+  .wordmark {
+    font-size: clamp(20px, 6vw, 24px);
+  }
+
+  .navtools {
+    gap: 8px;
+  }
+
+  .public-language-toggle,
+  .navstart {
+    min-height: 38px;
+    padding: 7px 10px !important;
+    font-size: 12px !important;
+  }
+
+  .mast nav {
+    display: none;
+  }
+
+  .menuopen nav {
+    display: grid;
+    inset-inline: 4%;
+    width: auto;
+    max-width: none;
+  }
+
+  .herocopy h1 {
+    font-size: clamp(2rem, 9vw, 3rem) !important;
+  }
+
+  .plot-real-3d {
+    height: clamp(280px, 92vw, 410px) !important;
+  }
+
+  .farm3d-scene {
+    width: min(500px, 125vw);
+    height: min(330px, 82vw);
+  }
+
+  .public-stats-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .public-stats-strip article {
+    min-height: 76px;
+    justify-content: flex-start;
+    padding: 12px 16px;
+  }
+
+  .public-stats-strip article + article {
+    border-inline-start: 0;
+    border-top: 1px solid var(--agri-border);
+  }
+
+  .public-products,
+  .portal .dash-products,
+  .portal .mini-products,
+  .portal .report-summary,
+  .portal .user-admin-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .public-product-image {
+    height: clamp(180px, 58vw, 245px);
+  }
+
+  .headingrow,
+  .public-heading,
+  .portal .admin-title-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .portal {
+    display: block;
+    padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+
+  .portal-side {
+    position: fixed;
+    z-index: 30;
+    inset: auto 0 0;
+    width: 100%;
+    height: calc(64px + env(safe-area-inset-bottom));
+    min-height: 0;
+    padding: 4px 6px env(safe-area-inset-bottom);
+    display: block;
+  }
+
+  .portal-brand,
+  .portal-user,
+  .portal-logout {
+    display: none !important;
+  }
+
+  .portal-side nav {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    height: 100%;
+    gap: 2px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    overscroll-behavior-inline: contain;
+  }
+
+  .portal-side nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portal-side nav button {
+    min-width: 52px;
+    min-height: 0;
+    flex: 1 0 52px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 3px;
+    padding: 4px 3px !important;
+    white-space: normal;
+  }
+
+  .portal-side nav button svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .portal-side nav span {
+    display: block !important;
+    max-width: 100%;
+    font-size: 9px !important;
+    line-height: 1.1;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .portal-topbar {
+    min-height: 68px;
+    padding-inline: 12px;
+  }
+
+  .portal-topbar > div:first-child > span,
+  .portal .portal-status-label {
+    display: none;
+  }
+
+  .portal-topbar h1 {
+    font-size: clamp(1rem, 4vw, 1.3rem) !important;
+  }
+
+  .portal-top-actions {
+    gap: 6px !important;
+  }
+
+  .portal-content {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .portal .welcome-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .portal .dash-kpis,
+  .portal .admin-five {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portal .dash-kpi {
+    padding: 12px;
+  }
+
+  .portal .dash-kpi > span {
+    width: 40px;
+    height: 40px;
+  }
+
+  .portal .dash-kpi b {
+    font-size: clamp(1.05rem, 5vw, 1.35rem) !important;
+    overflow-wrap: anywhere;
+  }
+
+  .portal .dash-kpi small {
+    font-size: 0.75rem !important;
+  }
+
+  .portal .welcome-strip h2 {
+    font-size: clamp(1.3rem, 6vw, 1.7rem) !important;
+    overflow-wrap: anywhere;
+  }
+
+  .portal .dash-card h2 {
+    font-size: 1.125rem !important;
+  }
+
+  .portal .delivery-progress {
+    display: flex !important;
+    gap: 4px;
+  }
+
+  .portal .delivery-progress > div {
+    flex: 0 0 88px;
+  }
+
+  .auth-form-panel {
+    padding: 76px 14px 24px;
+  }
+
+  .auth-back {
+    position: absolute;
+    inset-block-start: 12px;
+    inset-inline-end: 12px;
+  }
+
+  .role-pills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .public-market,
+  .public-solutions,
+  .public-delivery {
+    padding-block: clamp(48px, 12vw, 70px);
+  }
+
+  .public-cta > .wrap > div:last-child {
+    width: 100%;
+  }
+
+  .cta-primary,
+  .cta-secondary {
+    flex: 1 1 140px;
+  }
+}
+
+@media (max-width: 400px) {
+  .mast-inner {
+    width: calc(100% - 16px);
+    padding-inline: 9px;
+  }
+
+  .navtools {
+    gap: 5px;
+  }
+
+  .public-language-toggle,
+  .navstart {
+    padding-inline: 8px !important;
+  }
+
+  .portal .dash-kpis,
+  .portal .admin-five {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portal-content {
+    padding: 10px;
+  }
+
+  .portal .dash-card,
+  .portal .dash-kpi {
+    padding: 11px;
+  }
+
+  .auth-card {
+    padding: 17px 14px;
+  }
+
+  .role-pills {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal *,
+  .public-site * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

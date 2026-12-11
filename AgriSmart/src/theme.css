@@ -1,0 +1,915 @@
+:root {
+  color-scheme: light;
+  --agri-navy: #123b73;
+  --agri-navy-secondary: #194c83;
+  --agri-primary: #159447;
+  --agri-primary-deep: #087a3d;
+  --agri-green: var(--agri-primary);
+  --agri-green-deep: var(--agri-primary-deep);
+  --agri-green-soft: #e9f7ef;
+  --agri-primary-soft: var(--agri-green-soft);
+  --agri-primary-border: #bfe8cf;
+  --agri-sky: #edf7ff;
+  --agri-background: #f7fbff;
+  --agri-surface: #ffffff;
+  --agri-border: #d8e3ee;
+  --agri-border-soft: #eaf0f5;
+  --agri-text: #17324f;
+  --agri-muted: #5f7388;
+  --agri-success: var(--agri-primary-deep);
+  --agri-success-soft: var(--agri-green-soft);
+  --agri-warning: #8a5a10;
+  --agri-warning-soft: #fff5db;
+  --agri-error: #b42318;
+  --agri-error-soft: #fef3f2;
+  --agri-error-border: #efc5c2;
+  --agri-info-soft: var(--agri-sky);
+  --agri-focus: #147dce;
+  --agri-focus-ring: rgba(20, 125, 206, 0.16);
+  --agri-shadow-sm: 0 1px 2px rgba(18, 59, 115, 0.05), 0 2px 10px rgba(18, 59, 115, 0.04);
+  --agri-shadow-md: 0 12px 30px rgba(18, 59, 115, 0.12);
+  --agri-radius-sm: 10px;
+  --agri-radius: 14px;
+  --agri-radius-lg: 20px;
+}
+
+body,
+.public-site {
+  background: var(--agri-background) !important;
+  color: var(--agri-text) !important;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center !important;
+  gap: 0.24em;
+  color: inherit;
+  letter-spacing: -0.04em;
+}
+
+.wordmark-mark {
+  width: 1.25em;
+  height: auto;
+  flex: none;
+  object-fit: contain;
+}
+
+.wordmark-agri {
+  color: var(--agri-primary-deep);
+}
+
+.wordmark-smart {
+  color: var(--agri-navy);
+}
+
+.public-site {
+  font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+}
+
+.mast {
+  color: var(--agri-navy);
+}
+
+.mast-inner {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid rgba(255, 255, 255, 0.92) !important;
+  box-shadow: 0 8px 26px rgba(18, 59, 115, 0.11);
+}
+
+.solid .mast-inner {
+  background: rgba(255, 255, 255, 0.99) !important;
+}
+
+.mast nav a,
+.mast nav a:hover {
+  color: var(--agri-navy) !important;
+}
+
+.mast nav a[aria-current] {
+  color: var(--agri-primary-deep) !important;
+}
+
+.mast nav a[aria-current]::after,
+.nav-travel-indicator {
+  background: var(--agri-primary) !important;
+}
+
+.menuopen nav {
+  border: 1px solid var(--agri-border) !important;
+  background: var(--agri-surface) !important;
+  box-shadow: var(--agri-shadow-md);
+}
+
+.menuopen nav a {
+  color: var(--agri-navy) !important;
+}
+
+.menuopen nav a:hover,
+.menuopen nav a[aria-current] {
+  color: var(--agri-primary-deep) !important;
+}
+
+.public-language-toggle,
+.login-nav {
+  min-height: 40px;
+  border: 1px solid var(--agri-border) !important;
+  border-radius: var(--agri-radius-sm);
+  background: var(--agri-surface) !important;
+  color: var(--agri-navy) !important;
+  padding: 8px 13px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.public-language-toggle:hover,
+.login-nav:hover {
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary-border) !important;
+}
+
+.navstart,
+.discover,
+.accent-btn,
+.cta-primary,
+.auth-submit,
+.portal .primary-wide,
+.portal .accent-btn,
+.portal .db-market-controls > button:not(.db-details-button) {
+  background: var(--agri-primary-deep) !important;
+  color: var(--agri-surface) !important;
+}
+
+.navstart,
+.discover {
+  border-color: var(--agri-primary-deep) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 18px rgba(8, 122, 61, 0.17);
+}
+
+.navstart:hover,
+.discover:hover,
+.accent-btn:hover,
+.cta-primary:hover,
+.auth-submit:hover,
+.portal .primary-wide:hover:not(:disabled),
+.portal .accent-btn:hover {
+  background: #066b36 !important;
+}
+
+.hero {
+  min-height: 0;
+  padding: 104px 0 54px;
+  color: var(--agri-navy);
+  background:
+    radial-gradient(ellipse at 18% 82%, rgba(46, 170, 83, 0.11), transparent 35%),
+    radial-gradient(ellipse at 84% 17%, rgba(91, 174, 231, 0.12), transparent 34%),
+    linear-gradient(180deg, #eff8ff 0%, #ffffff 68%, #f1f9ff 100%) !important;
+}
+
+.hero::before {
+  opacity: 1;
+  background:
+    radial-gradient(ellipse at 7% 84%, rgba(147, 211, 159, .16), transparent 34%),
+    radial-gradient(ellipse at 92% 18%, rgba(132, 197, 232, .16), transparent 29%);
+}
+
+.hero::after {
+  display: block !important;
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto -6% -120px 48%;
+  height: 245px;
+  pointer-events: none;
+  border-radius: 58% 0 0 0;
+  background: linear-gradient(140deg, rgba(178, 226, 187, .3), rgba(21, 148, 71, .15));
+  transform: rotate(-5deg);
+}
+
+.hero-grid {
+  min-height: clamp(450px, 43vw, 590px);
+  padding-top: 0 !important;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+  gap: clamp(18px, 3vw, 54px) !important;
+}
+
+.herocopy {
+  padding-inline: 8px;
+}
+
+.herocopy h1 {
+  max-width: 720px;
+  color: var(--agri-navy);
+  font-size: clamp(44px, 5.6vw, 76px) !important;
+  line-height: 1.22 !important;
+  letter-spacing: -0.035em;
+}
+
+.herocopy h1 em {
+  color: var(--agri-primary-deep) !important;
+}
+
+.herocopy p {
+  max-width: 620px;
+  color: var(--agri-text) !important;
+  font-size: clamp(15px, 1.3vw, 18px) !important;
+}
+
+.eyebrow {
+  color: var(--agri-primary-deep) !important;
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary-border) !important;
+}
+
+.eyebrow i,
+.shortline {
+  background: var(--agri-primary) !important;
+}
+
+.discover {
+  min-height: 50px;
+  padding: 12px 21px;
+}
+
+.how {
+  color: var(--agri-navy) !important;
+}
+
+.how > span {
+  border-color: var(--agri-navy-secondary) !important;
+}
+
+.plot-static-old {
+  height: clamp(390px, 41vw, 560px) !important;
+  border-radius: 0;
+  background: none;
+}
+
+.plot-static-old .terrain {
+  mask-image: none;
+}
+
+.plot-static-old .terrain img {
+  filter: none !important;
+}
+
+.hero-orb {
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.8), rgba(169,220,181,.24) 48%, transparent 74%);
+  border-color: rgba(21, 148, 71, .1);
+}
+
+.hero-orb.orb-two,
+.hero-orb.orb-four {
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.8), rgba(173,218,244,.28) 52%, transparent 76%);
+}
+
+.public-stats {
+  position: relative;
+  z-index: 3;
+  margin-top: -26px;
+  margin-bottom: 32px;
+}
+
+.public-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 20px;
+  background: var(--agri-surface);
+  box-shadow: 0 12px 30px rgba(18, 59, 115, 0.1);
+}
+
+.public-stats-strip article {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 102px;
+  padding: 16px 22px;
+}
+
+.public-stats-strip article + article {
+  border-inline-start: 1px solid var(--agri-border);
+}
+
+.public-stats-strip article > span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border-radius: 14px;
+  background: var(--agri-green-soft);
+  color: var(--agri-primary-deep);
+}
+
+.public-stats-strip article div {
+  display: grid;
+  gap: 3px;
+}
+
+.public-stats-strip strong {
+  color: var(--agri-navy);
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.public-stats-strip small {
+  color: var(--agri-muted);
+  font-size: 13px;
+}
+
+.plot-static-old .terrain img {
+  border-radius: 0;
+}
+
+.public-market,
+.light {
+  background: var(--agri-background) !important;
+}
+
+.section-tag,
+.public-heading h2,
+.delivery-copy-public h2 {
+  color: var(--agri-navy);
+}
+
+.public-heading p,
+.delivery-copy-public > p {
+  color: var(--agri-muted) !important;
+}
+
+.public-products article,
+.solution-cards article,
+.delivery-flow-public span,
+.public-map-card,
+.auth-card {
+  background: var(--agri-surface);
+  border-color: var(--agri-border);
+  box-shadow: var(--agri-shadow-sm);
+}
+
+.public-products article:hover {
+  border-color: var(--agri-primary) !important;
+  box-shadow: var(--agri-shadow-md);
+}
+
+.public-product-image {
+  background: var(--agri-sky);
+}
+
+.public-product-image > span {
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary-border) !important;
+  color: var(--agri-primary-deep) !important;
+}
+
+.public-product-image > span i {
+  background: var(--agri-primary-deep) !important;
+}
+
+.public-product-copy h3,
+.public-product-copy b {
+  color: var(--agri-navy);
+}
+
+.public-product-copy b small,
+.public-product-copy p,
+.public-stock,
+.market-gate-note {
+  color: var(--agri-muted) !important;
+}
+
+.public-product-copy > button,
+.outline-btn,
+.cta-secondary {
+  border-color: var(--agri-border) !important;
+  background: var(--agri-surface) !important;
+  color: var(--agri-navy) !important;
+}
+
+.public-product-copy > button:hover,
+.outline-btn:hover,
+.cta-secondary:hover {
+  border-color: var(--agri-primary) !important;
+  background: var(--agri-green-soft) !important;
+  color: var(--agri-primary-deep) !important;
+}
+
+.market-gate-note svg {
+  color: var(--agri-navy-secondary) !important;
+}
+
+.public-market-state {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  grid-column: 1 / -1;
+  padding: 34px 22px;
+  border: 1px dashed var(--agri-border);
+  border-radius: var(--agri-radius);
+  background: var(--agri-surface);
+  color: var(--agri-muted);
+  text-align: center;
+}
+
+.public-market-state button {
+  padding: 9px 16px !important;
+  border-radius: var(--agri-radius-sm);
+  background: var(--agri-primary-deep) !important;
+  color: var(--agri-surface) !important;
+}
+
+.public-solutions {
+  background: var(--agri-sky) !important;
+}
+
+.solution-cards article {
+  border-radius: var(--agri-radius-lg);
+}
+
+.solution-cards article::after {
+  background: var(--agri-green-soft) !important;
+}
+
+.solution-icon,
+.delivery-flow-public i {
+  background: var(--agri-green-soft) !important;
+  color: var(--agri-primary-deep) !important;
+}
+
+.driver-card .solution-icon {
+  background: var(--agri-sky) !important;
+  color: var(--agri-navy) !important;
+}
+
+.solution-cards small,
+.solution-cards li {
+  color: var(--agri-muted) !important;
+}
+
+.solution-cards li::before {
+  background: var(--agri-primary) !important;
+  box-shadow: 0 0 0 4px var(--agri-green-soft) !important;
+}
+
+.delivery-flow-public span:nth-child(3) i,
+.delivery-flow-public span:nth-child(4) i {
+  background: var(--agri-sky) !important;
+  color: var(--agri-navy) !important;
+}
+
+.public-map-card {
+  background: var(--agri-sky) !important;
+}
+
+.map-top,
+.map-bottom {
+  background: var(--agri-surface) !important;
+  color: var(--agri-muted) !important;
+}
+
+.farm-pin {
+  background: var(--agri-primary-deep) !important;
+}
+
+.truck-pin {
+  background: var(--agri-navy-secondary) !important;
+}
+
+.home-pin {
+  background: var(--agri-primary-deep) !important;
+}
+
+.public-about {
+  padding-block: 74px;
+  background: var(--agri-sky) !important;
+  color: var(--agri-navy) !important;
+}
+
+.about-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-grid h2 {
+  color: var(--agri-navy);
+}
+
+.about-grid p {
+  color: var(--agri-muted) !important;
+}
+
+.about-stats b,
+.about-grid .shortline {
+  color: var(--agri-primary-deep) !important;
+}
+
+.about-grid .shortline {
+  background: var(--agri-green) !important;
+}
+
+.public-cta,
+.closing-cta-section {
+  background: var(--agri-background) !important;
+}
+
+.closing-cta-card {
+  background: linear-gradient(120deg, #ffffff 0%, #edf8ff 100%) !important;
+  border: 1px solid var(--agri-border);
+  box-shadow: var(--agri-shadow-md);
+}
+
+.closing-cta-copy h2,
+.closing-cta-brand .wordmark {
+  color: var(--agri-navy) !important;
+}
+
+.closing-cta-copy p {
+  color: var(--agri-muted) !important;
+}
+
+.closing-cta-actions .cta-secondary {
+  background: #fff !important;
+  color: var(--agri-navy) !important;
+  border-color: var(--agri-border) !important;
+}
+
+.closing-cta-actions .cta-primary {
+  background: var(--agri-primary-deep) !important;
+  color: #fff !important;
+}
+
+.closing-footer {
+  background: #edf7ff !important;
+  color: var(--agri-text) !important;
+  border-top: 1px solid var(--agri-border);
+}
+
+.closing-footer h3,
+.closing-footer .wordmark,
+.closing-footer a:hover,
+.closing-footer .footer-link-btn:hover {
+  color: var(--agri-navy) !important;
+}
+
+.closing-footer a,
+.closing-footer .footer-link-btn,
+.closing-footer strong,
+.closing-footer .footer-brand-block p,
+.closing-footer-bottom {
+  color: var(--agri-muted) !important;
+}
+
+.closing-footer-bottom {
+  border-color: var(--agri-border) !important;
+}
+
+.auth-page {
+  background: var(--agri-background) !important;
+}
+
+.auth-back {
+  border-color: var(--agri-border) !important;
+  color: var(--agri-navy) !important;
+}
+
+.auth-brand-panel {
+  background:
+    radial-gradient(circle at 12% 86%, rgba(21,148,71,.12), transparent 34%),
+    linear-gradient(145deg, #f7fcff 0%, #e8f5ff 100%) !important;
+  color: var(--agri-navy) !important;
+}
+
+.auth-brand-panel .wordmark,
+.auth-copy-block h1 {
+  color: var(--agri-navy) !important;
+}
+
+.auth-copy-block p {
+  color: var(--agri-muted) !important;
+}
+
+.auth-kicker,
+.auth-role-preview svg {
+  color: var(--agri-primary-deep) !important;
+}
+
+.auth-role-preview > div {
+  background: rgba(255,255,255,.78) !important;
+  border-color: var(--agri-border) !important;
+}
+
+.auth-role-preview b {
+  color: var(--agri-navy) !important;
+}
+
+.auth-role-preview small {
+  color: var(--agri-muted) !important;
+}
+
+.auth-form-panel {
+  background: #f7fbff !important;
+}
+
+.auth-card {
+  border-radius: var(--agri-radius-lg);
+  box-shadow: var(--agri-shadow-md);
+}
+
+.auth-switch {
+  background: var(--agri-sky) !important;
+}
+
+.auth-locale .language-toggle {
+  min-height: 38px;
+  padding: 7px 12px !important;
+  border: 1px solid var(--agri-border) !important;
+  border-radius: var(--agri-radius-sm) !important;
+  background: var(--agri-surface) !important;
+  color: var(--agri-navy) !important;
+}
+
+.auth-locale .language-toggle:hover {
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary-border) !important;
+}
+
+.auth-switch button.active,
+.role-pills button.selected {
+  color: var(--agri-navy) !important;
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary) !important;
+}
+
+.auth-card label {
+  color: var(--agri-text) !important;
+}
+
+.auth-card input,
+.auth-card select {
+  border-color: var(--agri-border) !important;
+  background: var(--agri-surface) !important;
+  color: var(--agri-text) !important;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  border-color: var(--agri-focus) !important;
+  box-shadow: 0 0 0 3px var(--agri-focus-ring) !important;
+}
+
+.auth-error,
+.portal .pm-form-error,
+.portal .pm-danger-button {
+  color: var(--agri-error) !important;
+  background: var(--agri-error-soft) !important;
+  border-color: var(--agri-error-border) !important;
+}
+
+.demo-role.admin,
+.demo-role.driver {
+  background: var(--agri-sky) !important;
+  color: var(--agri-navy) !important;
+}
+
+.portal .welcome-strip,
+.portal .welcome-strip.customer,
+.portal .welcome-strip.driver {
+  border: 1px solid var(--agri-primary-border) !important;
+  background: linear-gradient(120deg, var(--agri-green-soft), var(--agri-sky)) !important;
+  color: var(--agri-text) !important;
+  box-shadow: var(--agri-shadow-sm) !important;
+}
+
+.portal .welcome-strip span,
+.portal .welcome-strip p {
+  color: var(--agri-muted) !important;
+}
+
+.portal .welcome-strip h2 {
+  color: var(--agri-primary-deep) !important;
+}
+
+.portal .portal-side nav button.active svg {
+  color: var(--agri-primary-deep) !important;
+}
+
+.portal .portal-side nav button.active {
+  box-shadow: inset -3px 0 0 var(--agri-primary) !important;
+}
+
+.portal[dir="ltr"] .portal-side nav button.active {
+  box-shadow: inset 3px 0 0 var(--agri-primary) !important;
+}
+
+.portal .portal-logout:hover {
+  background: var(--agri-green-soft) !important;
+  border-color: var(--agri-primary-border) !important;
+}
+
+.notice,
+.notice.portal-notice {
+  border: 1px solid var(--agri-primary-border) !important;
+  background: var(--agri-surface) !important;
+  color: var(--agri-navy) !important;
+  box-shadow: var(--agri-shadow-md);
+}
+
+.portal .portal-side nav button.active {
+  background: var(--agri-green-soft) !important;
+  color: var(--agri-primary-deep) !important;
+}
+
+.portal .portal-notice {
+  border: 1px solid var(--agri-primary-border) !important;
+  background: var(--agri-surface) !important;
+  color: var(--agri-navy) !important;
+}
+
+.portal .pill.delay {
+  background: var(--agri-warning-soft) !important;
+  border-color: var(--agri-warning) !important;
+  color: var(--agri-warning) !important;
+}
+
+.portal .minprog > b {
+  background: linear-gradient(90deg, var(--agri-primary), var(--agri-primary-deep)) !important;
+}
+
+.portal .market-filter-error,
+.portal .favorites-error,
+.portal .review-error {
+  color: var(--agri-error) !important;
+}
+
+.portal .db-cart-unavailable,
+.portal .legacy-listing-note {
+  color: var(--agri-error) !important;
+}
+
+.portal .db-cart-row.is-unavailable {
+  border-color: var(--agri-error) !important;
+  background: var(--agri-error-soft) !important;
+}
+
+.portal .mini-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px !important;
+  border: 1px solid var(--agri-border) !important;
+  border-radius: var(--agri-radius-sm);
+  background: var(--agri-surface) !important;
+  color: var(--agri-text) !important;
+  text-align: start;
+}
+
+.portal .mini-product img {
+  width: 64px;
+  height: 56px;
+  border-radius: var(--agri-radius-sm);
+  object-fit: cover;
+}
+
+.portal .mini-product span {
+  display: grid;
+  gap: 3px;
+}
+
+.portal .mini-product small {
+  color: var(--agri-muted);
+}
+
+.portal .mini-product strong,
+.portal .db-market-price {
+  color: var(--agri-primary-deep);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--agri-focus) !important;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: 88px;
+  }
+
+  .hero-grid {
+    min-height: 0;
+    padding-top: 0 !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+  }
+
+  .hero::after {
+    inset-inline-start: 28%;
+    height: 180px;
+  }
+
+  .plot-static-old {
+    height: clamp(340px, 63vw, 480px) !important;
+  }
+
+  .public-stats-strip article {
+    min-height: 92px;
+    padding-inline: 14px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 80px 0 44px;
+  }
+
+  .hero-grid {
+    padding-top: 0 !important;
+  }
+
+  .hero::after {
+    inset-inline-start: 8%;
+    height: 140px;
+  }
+
+  .herocopy h1 {
+    font-size: clamp(38px, 10vw, 48px) !important;
+  }
+
+  .plot-static-old {
+    height: 340px !important;
+  }
+
+  .public-stats {
+    margin-top: -18px;
+  }
+
+  .public-stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .public-stats-strip article {
+    justify-content: flex-start;
+    min-height: 76px;
+    padding: 12px 18px;
+  }
+
+  .public-stats-strip article + article {
+    border-inline-start: 0;
+    border-top: 1px solid var(--agri-border);
+  }
+
+  .public-stats-strip article > span {
+    width: 42px;
+    height: 42px;
+  }
+
+  .closing-cta-card {
+    padding: 24px 20px;
+  }
+}
+
+.plot-static-old {
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+.plot-static-old .terrain {
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+
+.plot-static-old .terrain img {
+  border-radius: 0 !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  object-fit: contain !important;
+  filter:
+    drop-shadow(0 20px 24px rgba(13, 28, 20, 0.22))
+    drop-shadow(0 3px 4px rgba(13, 28, 20, 0.28)) !important;
+  translate: 0 -8px;
+  animation: farm-hero-float 8s ease-in-out infinite;
+}
+
+@keyframes farm-hero-float {
+  0%,
+  100% {
+    translate: 0 -8px;
+  }
+  50% {
+    translate: 0 -15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plot-static-old .terrain img {
+    animation: none !important;
+    translate: 0 -8px !important;
+  }
+}

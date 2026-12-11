@@ -1,0 +1,28 @@
+# Secrets and local configuration
+.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python runtime and generated files
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+backend/uploads/
+
+# Frontend dependencies and generated output
+**/node_modules/
+frontend/dist/
+AgriSmart/dist/
+
+# Local marketplace database and customer images
+AgriSmart/data/
+**/*.sqlite
+**/*.sqlite-*
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/

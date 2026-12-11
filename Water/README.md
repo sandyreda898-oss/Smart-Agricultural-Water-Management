@@ -1,0 +1,7 @@
+# Supplied irrigation model artifacts
+
+The files `best_model (1).joblib`, `preprocessing_pipeline (2).joblib`, and their JSON schema/metadata are preserved unchanged. The metadata describes a random-forest prediction of `estimated_etc_minus_rain_mm` (seasonal ETc minus rain), reports 30 independent train points and 8 test points, and warns that model selection used the test set. This is not measured field irrigation and should not be presented as validated Egyptian rice recommendations.
+
+The integrated module uses the scientific FAO-56 and paddy-rice water-balance engine for current recommendations. It exposes the supplied artifact's documented limitation and provides a separate training script for future farm-measured `observed_irrigation_mm` records. The script writes separate `irrigation_observed_model*` artifacts and never overwrites these supplied files.
+
+`field_irrigation_records.csv` is the training-data template. It currently contains headers only because the database has no actual irrigation measurements yet. Each row must be a real irrigation event and include its date, `farm_id`, crop and variety, growth-stage label, same-day weather, soil/system details, area, actual applied volume in m³, and measured or volume-derived field depth in mm. Do not copy recommended schedule values into the observed-water columns. The trainer requires at least 30 valid events from at least 5 different farm IDs before it will train or evaluate a model.

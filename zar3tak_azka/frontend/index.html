@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>زرعتك أذكى | تشخيص أمراض النبات بالذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">🌿</div>
+      <div>
+        <div class="brand-title">زرعتك أذكى</div>
+        <div class="brand-sub">معاً .. لزراعة أكثر استدامة</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#" class="active">الرئيسية</a>
+      <a href="#diagnose-section" id="plantDiseasesNav">أمراض النبات</a>
+      <a href="#treatments-section">التوصيات</a>
+      <a href="#assistant-section">المساعد الذكي</a>
+    </nav>
+    <div class="user-badge">👤</div>
+  </header>
+
+  <section class="hero">
+    <h1>تشخيص أمراض النبات بالذكاء الاصطناعي</h1>
+    <p>احصل على تشخيص دقيق .. مع حلول عملية لحماية محاصيلك</p>
+  </section>
+
+  <main id="diagnose-section" class="main-grid">
+    <aside class="left-column">
+      <div class="card upload-card">
+        <div class="card-header-green">ارفع صورة الورقة لتحليلها</div>
+        <div id="dropZone" class="drop-zone">
+          <div class="upload-icon">⬆️</div>
+          <div>اسحب الصورة هنا أو اختر ملف</div>
+          <small>(JPG, PNG)</small>
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden />
+          <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden />
+        </div>
+
+        <div class="action-buttons-row">
+          <button type="button" id="cameraBtn" class="btn-outline">📷 التقاط صورة</button>
+          <button type="button" id="sampleBtn" class="btn-outline">🖼️ مثال توضيحي</button>
+        </div>
+
+        <div id="previewBox" class="preview-box">
+          <img id="previewImg" src="" alt="معاينة ورقة النبات" />
+          <button type="button" id="clearImgBtn" class="clear-btn" title="إزالة الصورة">✕</button>
+        </div>
+
+        <button type="button" id="analyzeBtn" class="btn-primary">⚡ تحليل الصورة الآن</button>
+        <div id="statusMsg" class="status-msg"></div>
+      </div>
+
+      <div id="assistant-section" class="card assistant-card">
+        <div class="assistant-header">
+          <span class="bot-avatar">🤖</span>
+          <strong>المساعد الزراعي الذكي</strong>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+          <div class="bot-msg">
+            مرحباً! 👋<br />
+            أنا مساعدك الزراعي الذكي.. اسألني أي سؤال عن المرض أو العلاج.
+          </div>
+        </div>
+        <form id="chatForm" class="chat-input-row">
+          <input type="text" id="chatInput" placeholder="اكتب سؤالك هنا..." autocomplete="off" />
+          <button type="submit" class="send-btn">➤</button>
+        </form>
+      </div>
+    </aside>
+
+    <section class="right-column">
+      <div class="diagnosis-top-grid">
+        <div class="card leaf-card">
+          <img id="resultLeafImg" src="" alt="صورة الورقة المشخصة" />
+        </div>
+
+        <div class="card result-summary-card">
+          <div id="diagBadge" class="diag-badge">✔ تم التشخيص بنجاح</div>
+          <h2 id="diseaseTitleAr">اللفحة المبكرة</h2>
+          <div id="diseaseTitleEn" class="disease-en">(Early Blight)</div>
+          <div id="healthPill" class="health-pill infected">⚠ نبات مصاب</div>
+
+          <div class="confidence-box">
+            <span>نسبة الثقة</span>
+            <div id="confidenceCircle" class="confidence-circle">96.7%</div>
+          </div>
+        </div>
+
+        <div class="card crop-side-card">
+          <div class="crop-box">
+            <div class="crop-label">المحصول</div>
+            <div id="cropNameAr" class="crop-value">الطماطم</div>
+          </div>
+          <div class="symptoms-box">
+            <div class="symptoms-title">الأعراض باختصار</div>
+            <ul id="shortSymptomsList">
+              <li>بقع بنية على الأوراق</li>
+              <li>اصفرار وجفاف الأوراق</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="treatments-section" class="card treatments-card">
+        <div class="treatments-banner">🌿 التوصيات العلاجية المعتمدة</div>
+
+        <div class="treatments-grid">
+          <div class="info-block">
+            <h4>📖 ما هو المرض؟</h4>
+            <p id="whatIsDisease">مرض فطري يصيب أوراق الطماطم ويؤدي إلى تلفها وجفافها.</p>
+
+            <h4>⚠️ أسباب الإصابة</h4>
+            <p id="causesText">الرطوبة العالية، الأمطار، سوء التهوية.</p>
+
+            <h4>💊 العلاج المقترح</h4>
+            <p id="suggestedTreatment">استخدام مبيد فطري مناسب مع تحسين ظروف الزراعة.</p>
+          </div>
+
+          <div class="info-block">
+            <h4>🧪 الأدوية أو المواد الفعالة المناسبة</h4>
+            <p id="activeMaterials">مبيدات فطرية مناسبة حسب توصيات وزارة الزراعة.</p>
+
+            <h4>👨‍🌾 متى تراجع مهندس زراعي؟</h4>
+            <p id="consultAgronomist">إذا استمر المرض رغم العلاج أو زاد الانتشار.</p>
+          </div>
+
+          <div class="info-block">
+            <h4>🚿 طريقة الاستخدام</h4>
+            <p id="applicationMethod">رش النباتات في الصباح الباكر وتجنب الرش في الحر الشديد.</p>
+
+            <h4>🛡️ نصائح الوقاية</h4>
+            <ul id="preventionList">
+              <li>استخدام أصناف مقاومة</li>
+              <li>تحسين التهوية بين النباتات</li>
+              <li>عدم الإفراط في الري</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="result-footer-actions">
+          <button type="button" id="resetBtn" class="btn-secondary">↻ تشخيص صورة جديدة</button>
+          <button type="button" id="saveBtn" class="btn-secondary">⬇ حفظ النتيجة</button>
+          <button type="button" id="detailsBtn" class="btn-secondary">عرض تفاصيل أكثر ⌄</button>
+        </div>
+
+        <div id="extraDetailsBox" class="extra-details hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-strip">
+    <div>✅ معلومات موثوقة من وزارة الزراعة</div>
+    <div>✔ دقة عالية باستخدام الذكاء الاصطناعي</div>
+    <div>🌱 دعم مستمر للمزارع المصري</div>
+    <div class="footer-slogan">زراعة أذكى .. لمستقبل أفضل</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
