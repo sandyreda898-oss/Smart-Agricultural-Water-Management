@@ -1,0 +1,8 @@
+FROM node:24-bookworm-slim
+WORKDIR /app/AgriSmart
+COPY AgriSmart/package.json AgriSmart/package-lock.json ./
+RUN npm ci
+COPY AgriSmart ./
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=5174 AGRISMART_DB=/app/AgriSmart/data/farm.sqlite
+EXPOSE 5174
+CMD ["node", "server/index.mjs"]

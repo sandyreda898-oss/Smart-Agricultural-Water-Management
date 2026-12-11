@@ -1,0 +1,92 @@
+services:
+  database:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:?run setup-env.sh first}
+      POSTGRES_USER: ${DB_USER:?run setup-env.sh first}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run setup-env.sh first}
+    volumes:
+      - platform_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 10s
+      timeout: 5s
+      retries: 8
+
+  api:
+    build:
+      context: ../..
+      dockerfile: deploy/oci/Dockerfile.api
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${DB_USER}:${DB_PASSWORD}@database:5432/${DB_NAME}
+      JWT_SECRET: ${JWT_SECRET:?run setup-env.sh first}
+      ADMIN_API_KEY: ${ADMIN_API_KEY:?run setup-env.sh first}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      CORS_ORIGINS: ${PLATFORM_URL},${MARKET_URL}
+      FRONTEND_URL: ${PLATFORM_URL}
+      PUBLIC_API_URL: ${PLATFORM_URL}
+      AGRISMART_API_URL: http://market:5174
+      AGRISMART_PROVISION_KEY: ${AGRISMART_PROVISION_KEY:?run setup-env.sh first}
+      SMTP_HOST: ${SMTP_HOST:-smtp.gmail.com}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+    volumes:
+      - disease_uploads:/app/backend/uploads
+
+  market:
+    build:
+      context: ../..
+      dockerfile: deploy/oci/Dockerfile.market
+    restart: unless-stopped
+    environment:
+      HOST: 0.0.0.0
+      PORT: 5174
+      NODE_ENV: production
+      AGRISMART_DB: /app/AgriSmart/data/farm.sqlite
+      AGRISMART_ADMIN_EMAIL: ${ADMIN_EMAIL}
+      AGRISMART_ADMIN_PASSWORD: ${AGRISMART_ADMIN_PASSWORD:?run setup-env.sh first}
+      AGRISMART_PROVISION_KEY: ${AGRISMART_PROVISION_KEY:?run setup-env.sh first}
+    volumes:
+      - marketplace_data:/app/AgriSmart/data
+
+  frontend:
+    build:
+      context: ../..
+      dockerfile: deploy/oci/Dockerfile.frontend
+      args:
+        VITE_API_URL: ${PLATFORM_URL}
+        VITE_AGRISMART_URL: ${MARKET_URL}
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - api
+      - frontend
+      - market
+    environment:
+      PLATFORM_DOMAIN: ${PLATFORM_DOMAIN}
+      MARKET_DOMAIN: ${MARKET_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  platform_db:
+  disease_uploads:
+  marketplace_data:
+  caddy_data:
+  caddy_config:
