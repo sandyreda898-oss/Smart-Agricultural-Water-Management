@@ -89,7 +89,7 @@ export function ProductPhoto({
 export function Mark() {
   return (
     <span className="wordmark" dir="ltr">
-      <img className="wordmark-mark" src="/agrismart-logo.png" alt="" aria-hidden="true" />
+      <img className="wordmark-mark" src="/agrismart-mark.svg" alt="" aria-hidden="true" />
       <span><span className="wordmark-agri">Agri</span><span className="wordmark-smart">Smart</span></span>
     </span>
   );

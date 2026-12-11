@@ -2826,3 +2826,15 @@ html.is-nav-scrolling .scroll-reveal{transition:none!important;will-change:auto!
 .delivery-progress{grid-template-columns:repeat(8,minmax(0,1fr))!important;overflow-x:auto;padding-bottom:4px}
 .delivery-progress>div{min-width:78px}
 @media(max-width:900px){.delivery-progress{display:flex!important;overflow-x:auto;gap:4px}.delivery-progress>div{flex:0 0 90px}}
+/* Keep the AgriSmart mark fitted beside the wordmark in the public header and footer. */
+.wordmark {
+  align-items: center !important;
+  gap: 0.16em;
+}
+.wordmark-mark {
+  display: block;
+  width: 1.12em;
+  height: 1.12em;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
