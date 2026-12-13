@@ -12,10 +12,12 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy import func
 
 from .agronomy import (
-    crop_timeline, eto_fao56, percolation_for_soil, rice_stage, seasonal_projection,
+    build_full_season_calendar, crop_timeline, eto_fao56, percolation_for_soil,
+    recommend_egypt_rice_plan, rice_stage, seasonal_projection, seasonal_stage_plan,
 )
 from .ml import predict as predict_ml, status as ml_status
 from .optimizer import compare_schedules
+from .soil import fetch_soil_profile
 from .weather import WeatherUnavailable, current_conditions, weather_bundle
 
 FEDDAN_M2 = 4200.0
@@ -34,18 +36,22 @@ class FarmInput(BaseModel):
     area_feddan: float = Field(gt=0, le=100000)
     crop_type: Literal["rice"] = "rice"
     rice_variety: str = Field(default="غير محدد", min_length=1, max_length=100)
-    planting_date: date
-    season_days: int = Field(default=150, ge=90, le=210)
+    planting_date: date | None = None
+    season_days: int = Field(default=135, ge=90, le=210)
     irrigation_system: Literal["flood", "laser_levelled", "alternate_wetting_drying", "drip", "sprinkler", "other"] = "flood"
     soil_texture: Literal["clay", "loam", "sand", "unknown"] = "unknown"
     efficiency_pct: float | None = Field(default=None, ge=30, le=100)
     percolation_mm_day: float | None = Field(default=None, ge=1, le=12)
-    land_preparation_mm: float = Field(default=200, ge=0, le=400)
-    establishment_water_mm: float = Field(default=100, ge=0, le=200)
-    current_water_depth_mm: float = Field(default=50, ge=0, le=150)
+    land_preparation_mm: float = Field(default=80, ge=0, le=400)
+    establishment_water_mm: float = Field(default=40, ge=0, le=200)
+    current_water_depth_mm: float = Field(default=25, ge=0, le=150)
     target_water_depth_mm: float = Field(default=50, ge=20, le=150)
-    minimum_water_depth_mm: float = Field(default=20, ge=0, le=100)
+    minimum_water_depth_mm: float = Field(default=15, ge=0, le=100)
+    pump_type: str | None = Field(default=None, max_length=60)
+    pipe_diameter_inch: int | None = Field(default=None, ge=1, le=24)
+    previous_crop: Literal["wheat", "clover", "faba_bean", "sugar_beet", "fallow"] = "wheat"
     pump_flow_m3_h: float | None = Field(default=None, gt=0, le=100000)
+    preview_stage: Literal["auto", "initial", "development", "mid", "late"] = "auto"
     max_daily_delivery_m3: float | None = Field(default=None, gt=0, le=100000000)
     available_water_m3_week: float | None = Field(default=None, ge=0, le=100000000)
 
@@ -122,7 +128,14 @@ def _upsert_farm(data: FarmInput, user: Any, session: Any, farm_model: Any) -> A
         farm = farm_model(user_id=user.id)
         session.add(farm)
     efficiency = data.efficiency_pct or EFFICIENCY_DEFAULTS[data.irrigation_system]
-    values = data.model_dump(exclude={"farm_id"})
+    rec = recommend_egypt_rice_plan(data.latitude, data.longitude)
+    values = data.model_dump(exclude={"farm_id", "pump_type", "pipe_diameter_inch", "preview_stage", "previous_crop"})
+    if not values.get("planting_date"):
+        values["planting_date"] = rec["recommended_planting_date"]
+    if values.get("soil_texture") == "unknown":
+        values["soil_texture"] = rec["default_soil_texture"]
+    if not values.get("rice_variety") or values["rice_variety"] == "غير محدد":
+        values["rice_variety"] = rec["recommended_variety"]
     values["efficiency_pct"] = efficiency
     for key, value in values.items():
         setattr(farm, key, value)
@@ -156,7 +169,20 @@ def _recent_nasa_et0(weather: dict[str, Any], latitude: float) -> dict[str, Any]
 
 
 def _calculate(data: FarmInput, weather: dict[str, Any], farm_id: int) -> dict[str, Any]:
-    percolation, percolation_source = percolation_for_soil(data.soil_texture, data.percolation_mm_day)
+    soil_profile = fetch_soil_profile(data.latitude, data.longitude)
+    recommendation = recommend_egypt_rice_plan(
+        data.latitude, data.longitude, previous_crop=data.previous_crop, soil_profile=soil_profile
+    )
+    planting_date = data.planting_date or recommendation["recommended_planting_date"]
+    effective_soil = soil_profile["texture_key"] if data.soil_texture == "unknown" else data.soil_texture
+    effective_variety = recommendation["recommended_variety"] if (not data.rice_variety or data.rice_variety == "غير محدد") else data.rice_variety
+    if data.percolation_mm_day is not None:
+        percolation, percolation_source = float(data.percolation_mm_day), "قيمة أدخلها المستخدم"
+    elif data.soil_texture == "unknown":
+        percolation = float(soil_profile["estimated_percolation_mm_day"])
+        percolation_source = soil_profile["source"]
+    else:
+        percolation, percolation_source = percolation_for_soil(effective_soil, None)
     efficiency = data.efficiency_pct or EFFICIENCY_DEFAULTS[data.irrigation_system]
     pressure = float(weather["pressure_kpa_for_forecast"])
     forecast_rows = weather["forecast"]["days"]
@@ -174,7 +200,11 @@ def _calculate(data: FarmInput, weather: dict[str, Any], farm_id: int) -> dict[s
             )
         except (ValueError, OverflowError):
             continue
-        crop_day = (day - data.planting_date).days
+        if data.preview_stage != "auto":
+            stage_day_map = {"initial": 10, "development": round(data.season_days * 0.30), "mid": round(data.season_days * 0.60), "late": round(data.season_days * 0.90)}
+            crop_day = stage_day_map[data.preview_stage]
+        else:
+            crop_day = (day - planting_date).days
         stage = rice_stage(crop_day, data.season_days)
         etc = eto * stage["kc"]
         daily_percolation = percolation if stage["kc"] > 0 else 0.0
@@ -207,13 +237,25 @@ def _calculate(data: FarmInput, weather: dict[str, Any], farm_id: int) -> dict[s
     monthly = (weather.get("climatology") or {}).get("monthly")
     if monthly:
         projection = seasonal_projection(
-            data.planting_date, data.season_days, data.latitude, monthly,
+            planting_date, data.season_days, data.latitude, monthly,
             pressure, percolation, data.land_preparation_mm, data.establishment_water_mm,
             efficiency, data.area_feddan,
         )
 
-    crop_day_now = (date.today() - data.planting_date).days
+    crop_day_now = (date.today() - planting_date).days
     stage_now = rice_stage(crop_day_now, data.season_days)
+    is_off_season = (date.today().month not in (4, 5, 6, 7, 8, 9)) or (crop_day_now < 0) or (crop_day_now >= data.season_days)
+    refill_mm = max(35.0, float(data.target_water_depth_mm - data.minimum_water_depth_mm))
+    stage_plan = seasonal_stage_plan(
+        planting_date, data.season_days, data.latitude, monthly, pressure,
+        percolation, efficiency, data.area_feddan, refill_mm, data.pump_flow_m3_h,
+    )
+    peak_stage = stage_plan[2] if len(stage_plan) > 2 else stage_plan[0]
+    irrigation_calendar = build_full_season_calendar(
+        planting_date, data.season_days, stage_plan,
+        data.land_preparation_mm, data.establishment_water_mm,
+        efficiency, data.area_feddan, data.pump_flow_m3_h,
+    )
     opt_days = comparison["optimized"]["daily"]
     next_event = next((item for item in opt_days if item["irrigation_m3"] > 0), None)
     first_day = daily[0]
@@ -225,21 +267,39 @@ def _calculate(data: FarmInput, weather: dict[str, Any], farm_id: int) -> dict[s
         "rh_pct": float(first_day["rh_pct"]), "solar_mj_m2_day": float(first_day["solar_mj_m2_day"]),
         "wind_ms": float(first_day["wind2m_m_s"]), "growth_day": first_day["growth_day"],
         "growth_stage_ar": first_day["stage_ar"], "crop_type": data.crop_type,
-        "rice_variety": data.rice_variety,
+        "rice_variety": effective_variety,
         "kc": first_day["kc"], "percolation_mm_day": first_day["percolation_mm_day"],
         "soil_texture": data.soil_texture, "irrigation_system": data.irrigation_system,
         "standing_water_mm": data.current_water_depth_mm, "area_feddan": data.area_feddan,
     }
     ml = predict_ml(ml_features)
+    season_warning_ar = None
+    if planting_date.month not in (4, 5, 6, 7):
+        season_warning_ar = (
+            f"تنبيه زراعي: تاريخ الزراعة ({planting_date.isoformat()}) خارج موسم الأرز المعتاد في مصر "
+            "(منتصف أبريل حتى نهاية يونيو). يُنصح بضبط تاريخ الزراعة على مايو أو يونيو للحصول على نتائج موسمية واقعية."
+        )
+    pump_flow_m3_min = round(data.pump_flow_m3_h / 60.0, 3) if data.pump_flow_m3_h else None
     return {
         "farm_id": farm_id,
+        "is_off_season": is_off_season,
+        "season_warning_ar": season_warning_ar,
+        "recommendation": {
+            **recommendation,
+            "recommended_planting_date": recommendation["recommended_planting_date"].isoformat(),
+            "effective_soil_texture": effective_soil,
+            "effective_variety": effective_variety,
+        },
+        "soil_profile": soil_profile,
+        "stage_plan": stage_plan,
+        "irrigation_calendar": irrigation_calendar,
         "calculated_at": datetime.now(timezone.utc).isoformat(),
         "farm": {**data.model_dump(mode="json"), "farm_id": farm_id, "efficiency_pct": efficiency,
                  "percolation_mm_day": percolation},
         "crop": {
-            "name_ar": "الأرز", "variety": data.rice_variety, "planting_date": data.planting_date.isoformat(),
+            "name_ar": "الأرز", "variety": effective_variety, "planting_date": planting_date.isoformat(),
             "season_days": data.season_days, "day_after_planting": crop_day_now,
-            "growth_stage": stage_now, "timeline": crop_timeline(data.planting_date, data.season_days),
+            "growth_stage": stage_now, "timeline": crop_timeline(planting_date, data.season_days),
         },
         "weather": {
             "nasa_power_observations": weather.get("observed"),
@@ -274,8 +334,16 @@ def _calculate(data: FarmInput, weather: dict[str, Any], farm_id: int) -> dict[s
             "next_irrigation_date": next_event["date"] if next_event else None,
             "next_irrigation_m3": next_event["irrigation_m3"] if next_event else 0,
             "next_duration_hours": next_event["duration_hours"] if next_event else None,
+            "next_duration_minutes": next_event["duration_minutes"] if next_event else None,
+            "next_duration_text_ar": next_event["duration_text_ar"] if next_event else None,
+            "pump_flow_m3_h": data.pump_flow_m3_h,
+            "pump_flow_m3_min": pump_flow_m3_min,
+            "typical_irrigation_m3": peak_stage["irrigation_m3"],
+            "typical_duration_text_ar": peak_stage["duration_text_ar"],
+            "typical_interval_days": peak_stage["interval_days"],
+            "typical_daily_gross_m3": peak_stage["daily_gross_m3"],
             "days": opt_days,
-            "notice_ar": ("لا توجد رية متوقعة ضمن الأيام المتاحة؛ راجعي التوقعات قبل اتخاذ القرار."
+            "notice_ar": ("لا توجد رية متوقعة ضمن الأيام المتاحة؛ راجعي التوقعات أو فعّلي معاينة مرحلة النمو."
                           if next_event is None else next_event["reason_ar"]),
         },
         "optimization": comparison,
