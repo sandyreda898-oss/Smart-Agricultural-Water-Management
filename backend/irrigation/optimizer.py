@@ -7,6 +7,19 @@ from typing import Any
 M3_PER_MM_FEDDAN = 4.2  # 1 mm × 4,200 m²
 
 
+def format_duration_ar(minutes: int | None) -> str | None:
+    if minutes is None:
+        return None
+    if minutes <= 0:
+        return "0 دقيقة"
+    hours, mins = divmod(int(minutes), 60)
+    if hours == 0:
+        return f"{mins} دقيقة"
+    if mins == 0:
+        return f"{hours} ساعة"
+    return f"{hours} ساعة و{mins} دقيقة"
+
+
 def _run_scenario(
     days: list[dict[str, Any]], area_feddan: float, efficiency_pct: float,
     start_depth_mm: float, target_depth_mm: float, min_depth_mm: float,
@@ -78,6 +91,8 @@ def _run_scenario(
             "rain_mm": round(rain, 2), "percolation_mm": round(float(item["percolation_mm_day"]), 2),
             "irrigation_net_mm": round(net_applied, 2), "irrigation_m3": round(event_gross_m3, 2),
             "duration_hours": round(event_gross_m3 / pump_flow_m3_h, 2) if pump_flow_m3_h else None,
+            "duration_minutes": round((event_gross_m3 / pump_flow_m3_h) * 60) if (pump_flow_m3_h and event_gross_m3 > 0) else (0 if pump_flow_m3_h else None),
+            "duration_text_ar": format_duration_ar(round((event_gross_m3 / pump_flow_m3_h) * 60)) if (pump_flow_m3_h and event_gross_m3 > 0) else ("لا تشغيل" if pump_flow_m3_h else None),
             "water_depth_start_mm": round(before, 2), "water_depth_end_mm": round(storage, 2),
             "overflow_mm": round(overflow, 2), "capacity_limited": shortfall, "reason_ar": why,
         })
